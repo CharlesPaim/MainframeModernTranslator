@@ -1,0 +1,5 @@
+{
+  "name": "Mainframe to Modern Code Migrator",
+  "description": "An application to help mainframe developers (COBOL, Natural) learn modern languages by translating code snippets and explaining the concepts in Java, Python, C#, and PHP.",
+  "requestFramePermissions": []
+}
